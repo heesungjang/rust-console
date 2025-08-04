@@ -1,0 +1,13 @@
+{
+  "turbo_console_log": {
+    "log_function": "console.log",
+    "prefix": "🚀",
+    "include_file_info": true,
+    "include_line_number": true,
+    "quote_style": "single",
+    "wrap_log_message": true,
+    "add_semicolon": true,
+    "delimiter_inside_message": "~",
+    "log_type": "warn"
+  }
+}

@@ -1,0 +1,11 @@
+[
+  {
+    "context": "Editor",
+    "bindings": {
+      "ctrl-l": "turbo-console-log:insert-log",
+      "ctrl-shift-l c": "turbo-console-log:comment-logs",
+      "ctrl-shift-l u": "turbo-console-log:uncomment-logs",
+      "ctrl-shift-l d": "turbo-console-log:delete-logs"
+    }
+  }
+]

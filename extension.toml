@@ -1,0 +1,15 @@
+id = "turbo-console-log"
+name = "Turbo Console Log"
+description = "Automated logging for JavaScript and TypeScript - quickly insert, comment, and delete console.log statements"
+version = "0.1.0"
+schema_version = 1
+authors = ["Your Name <your.email@example.com>"]
+repository = "https://github.com/yourusername/turbo-console-log-zed"
+
+[slash_commands.insert-log]
+description = "Insert console.log for selected variable"
+requires_argument = true
+
+[slash_commands.log]
+description = "Generate console.log statement"
+requires_argument = true
